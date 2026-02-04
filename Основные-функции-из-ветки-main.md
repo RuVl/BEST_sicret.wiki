@@ -16,7 +16,7 @@ async def choose_template(_: Message, dialog_manager: DialogManager):
 ---
 
 ## 2. 🔍 **НАХОДИТ ШАБЛОНЫ**
-**Файл:** [`includes/jsonschema.py`](https://github.com/RuVI/BEST_sicret/blob/main/includes/jsonschema.py)
+**Файл:** [`includes/jsonschema.py`](https://github.com/RuVI/BEST_sicret/blob/main/bot/includes/jsonschema.py)
 
 ```python
 def get_available_templates() -> list[str]:
@@ -34,7 +34,7 @@ def get_available_templates() -> list[str]:
 ---
 
 ## 3. 🏗️ **СТРОИТ ФОРМУ**
-**Файл:** [`includes/templates/main.py`](https://github.com/RuVI/BEST_sicret/blob/main/includes/templates/main.py)
+**Файл:** [`includes/templates/main.py`](https://github.com/RuVI/BEST_sicret/blob/main/bot/includes/templates/main.py)
 
 ```python
 def create_context(schema: dict, parent: 'BaseContext' = None, required: bool = False) -> 'BaseContext':
@@ -54,7 +54,7 @@ def create_context(schema: dict, parent: 'BaseContext' = None, required: bool = 
 ---
 
 ## 4. 🖨️ **ГЕНЕРИРУЕТ ДОКУМЕНТ**
-**Файл:** [`includes/jsonschema.py`](https://github.com/RuVI/BEST_sicret/blob/main/includes/jsonschema.py)
+**Файл:** [`includes/jsonschema.py`](https://github.com/RuVI/BEST_sicret/blob/main/bot/includes/jsonschema.py)
 
 ```python
 def generate_document(template_name: str, data: dict) -> DocxTemplate:
@@ -72,7 +72,7 @@ def generate_document(template_name: str, data: dict) -> DocxTemplate:
 ---
 
 ## 5. 🎭 **ОСНОВНОЙ ДИАЛОГ**
-**Файл:** [`dialogs/user/templates.py`](https://github.com/RuVI/BEST_sicret/blob/main/dialogs/user/templates.py)
+**Файл:** [`dialogs/user/templates.py`](https://github.com/RuVI/BEST_sicret/blob/main/bot/dialogs/user/templates.py)
 
 ```python
 template_dialog = Dialog(
