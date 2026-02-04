@@ -16,7 +16,7 @@ async def choose_template(_: Message, dialog_manager: DialogManager):
 ---
 
 ## 2. 🔍 **НАХОДИТ ШАБЛОНЫ**
-**Файл:** [`includes/jsonschema.py`](https://github.com/RuVI/BEST_sicret/blob/main/bot/includes/jsonschema.py)
+**Файл:** [`includes/jsonschema.py`](https://github.com/RuVl/BEST_sicret/blob/main/bot/includes/jsonschema.py)
 
 ```python
 def get_available_templates() -> list[str]:
