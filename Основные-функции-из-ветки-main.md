@@ -34,7 +34,7 @@ def get_available_templates() -> list[str]:
 ---
 
 ## 3. 🏗️ **СТРОИТ ФОРМУ**
-**Файл:** [`includes/templates/main.py`](https://github.com/RuVI/BEST_sicret/blob/main/bot/includes/templates/main.py)
+**Файл:** [`includes/templates/main.py`](https://github.com/RuVl/BEST_sicret/blob/main/bot/includes/templates/main.py)
 
 ```python
 def create_context(schema: dict, parent: 'BaseContext' = None, required: bool = False) -> 'BaseContext':
