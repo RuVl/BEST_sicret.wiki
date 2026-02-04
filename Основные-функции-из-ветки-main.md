@@ -54,7 +54,7 @@ def create_context(schema: dict, parent: 'BaseContext' = None, required: bool = 
 ---
 
 ## 4. 🖨️ **ГЕНЕРИРУЕТ ДОКУМЕНТ**
-**Файл:** [`includes/jsonschema.py`](https://github.com/RuVI/BEST_sicret/blob/main/bot/includes/jsonschema.py)
+**Файл:** [`includes/jsonschema.py`](https://github.com/RuVl/BEST_sicret/blob/main/bot/includes/jsonschema.py)
 
 ```python
 def generate_document(template_name: str, data: dict) -> DocxTemplate:
@@ -72,7 +72,7 @@ def generate_document(template_name: str, data: dict) -> DocxTemplate:
 ---
 
 ## 5. 🎭 **ОСНОВНОЙ ДИАЛОГ**
-**Файл:** [`dialogs/user/templates.py`](https://github.com/RuVI/BEST_sicret/blob/main/bot/dialogs/user/templates.py)
+**Файл:** [`dialogs/user/templates.py`](https://github.com/RuVl/BEST_sicret/blob/main/bot/dialogs/user/templates.py)
 
 ```python
 template_dialog = Dialog(
