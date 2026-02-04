@@ -1,5 +1,5 @@
 
-## 1.  **ЗАПУСК ДИАЛОГА** 
+##   **ЗАПУСК ДИАЛОГА** 
 **Файл:** [`handlers/commands.py`](https://github.com/RuVl/BEST_sicret/blob/main/bot/handlers/commands.py)
 
 ```python
@@ -15,7 +15,7 @@ async def choose_template(_: Message, dialog_manager: DialogManager):
 
 ---
 
-## 2.  **НАХОДИТ ШАБЛОНЫ**
+##   **НАХОДИТ ШАБЛОНЫ**
 **Файл:** [`includes/jsonschema.py`](https://github.com/RuVl/BEST_sicret/blob/main/bot/includes/jsonschema.py)
 
 ```python
@@ -33,7 +33,7 @@ def get_available_templates() -> list[str]:
 
 ---
 
-## 3.  **СТРОИТ ФОРМУ**
+##   **СТРОИТ ФОРМУ**
 **Файл:** [`includes/templates/main.py`](https://github.com/RuVl/BEST_sicret/blob/main/bot/includes/templates/main.py)
 
 ```python
@@ -53,7 +53,7 @@ def create_context(schema: dict, parent: 'BaseContext' = None, required: bool = 
 
 ---
 
-## 4.  **ГЕНЕРИРУЕТ ДОКУМЕНТ**
+##   **ГЕНЕРИРУЕТ ДОКУМЕНТ**
 **Файл:** [`includes/jsonschema.py`](https://github.com/RuVl/BEST_sicret/blob/main/bot/includes/jsonschema.py)
 
 ```python
@@ -71,7 +71,7 @@ def generate_document(template_name: str, data: dict) -> DocxTemplate:
 
 ---
 
-## 5.  **ОСНОВНОЙ ДИАЛОГ**
+##   **ОСНОВНОЙ ДИАЛОГ**
 **Файл:** [`dialogs/user/templates.py`](https://github.com/RuVl/BEST_sicret/blob/main/bot/dialogs/user/templates.py)
 
 ```python
