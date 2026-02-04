@@ -1,6 +1,6 @@
 
 ## 1. 🎬 **ЗАПУСК ДИАЛОГА** 
-**Файл:** [`handlers/commands.py`](https://github.com/RuVI/BEST_sicret/blob/main/handlers/commands.py)
+**Файл:** [`handlers/commands.py`](https://github.com/RuVI/BEST_sicret/bot/handlers/commands.py)
 
 ```python
 @router.message(Command('create_document'))
