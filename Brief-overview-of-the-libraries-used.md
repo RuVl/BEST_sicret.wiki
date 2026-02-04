@@ -1,15 +1,15 @@
 Библиотеки, используемые в проекте BEST_sicret.
 
-## Общая информация
+# Общая информация
 
-# Enviroment
+## Enviroment
 
 **python-environ~=0.4.54**
 
 - Загрузка переменных окружения из .env-файлов с поддержкой типизации (строки, числа, булевые).
 - Документация - https://pypi.org/project/python-environ/, https://django-environ.readthedocs.io/en/latest/
 
-# Telegram
+## Telegram
 
 **aiogram~=3.20.0**  
 - Асинхронный фреймворк для создания Telegram-ботов через Bot API. Обрабатывает сообщения, команды, кнопки, медиа.
@@ -48,14 +48,14 @@
 - (aiohttp speedup) high speed universal character encoding detector
 
 
-# Cache
+## Cache
 
 **redis[hiredis]~=5.2.1**
 - Клиент для базы данных Redis. [hiredis] добавляет оптимизированный парсер на C.
 Хранит состояния пользователей (FSM), сессии, кэш. Необходим для масштабирования бота на несколько серверов.
 - Документация - https://redis.readthedocs.io/?spm=a2ty_o01.29997173.0.0.74ba5171iK0Qna
 
-# Logging
+## Logging
 
 **structlog~=25.3.0**
 - Структурированное логирование (логи в формате JSON, контекстные данные, цепочки обработки).
@@ -67,7 +67,7 @@
 Делает логи читаемыми в терминале: ошибки — красным, отладка — синим и т.д. Работает вместе с structlog.
 - Документация - https://github.com/tartley/colorama?spm=a2ty_o01.29997173.0.0.74ba5171iK0Qna, https://pypi.org/project/colorama/
 
-# Localization
+## Localization
 
 **fluent.runtime~=0.4.0**
 - Runtime для локализации по стандарту Fluent (Mozilla). Поддерживает множественное число, гендер, интерполяцию переменных.
@@ -79,7 +79,7 @@
 Используется внутри fluent.runtime для чтения и валидации переводов.
 - Документация - https://projectfluent.org/python-fluent/fluent.syntax/0.19.0/
 
-# Templates (.docx)
+## Templates (.docx)
 
 **docxtpl~=0.20.0**
 - Генерация .docx-документов из шаблонов с синтаксисом Jinja2 (переменные, циклы, условия).
